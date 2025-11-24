@@ -1,0 +1,5 @@
+{
+  "name": "Prime Flow",
+  "description": "A number-theoretic visualization tool that simulates a flow of prime factors between cells, resolving to a state of pure primes and ones.",
+  "requestFramePermissions": []
+}
